@@ -1,14 +1,14 @@
-# Adélie Interface - Diagnostic Tool 🚀
+# Dust Collector Interface - Diagnostic Tool 🚀
 
-Tento nástroj slouží pro oživování, testování a update firmware hardware **greenBOX (Adélie) Interface**.
-Projekt byl migrován z CRA na **Vite** pro vyšší rychlost a stabilitu.
+Tento nástroj slouží pro oživování, testování a update firmware (to až později) hardware **Rockhopper - DUST COLLECTOR INTERFACE**.
+Projekt byl odvozen z Adelie Interface Test Tool.
 
 ## 🛠️ Vývojové příkazy
 
 V kořenovém adresáři projektu můžeš spouštět:
 
 ### `npm run dev`
-Spustí aplikaci ve vývojovém režimu na [http://localhost:3000/Adelie-interface-test/).  
+Spustí aplikaci ve vývojovém režimu na [http://localhost:3000/Rockhopper/).  
 Stránka se automaticky obnoví při uložení změn v kódu.
 
 ### `npm run build`
