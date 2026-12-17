@@ -1,0 +1,58 @@
+.runtime-bits {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: stretch;
+	gap: 10px;
+}
+
+.runtime-bit-column {
+	padding: 10px 12px;
+	border: 1px solid #3c4652;
+	border-radius: 6px;
+	background: #191f27;
+}
+
+.runtime-bit-column h3 {
+	margin: 0 0 8px;
+	font-size: 13px;
+	font-weight: 700;
+	color: #c9daec;
+}
+
+.runtime-bit-column ul {
+	display: grid;
+	gap: 5px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.runtime-bit-chip {
+	padding: 3px 8px;
+	border: 1px solid #46515f;
+	border-radius: 5px;
+	background: #242d38;
+	color: #ccd6e1;
+	font-size: 13px;
+	font-weight: 600;
+}
+
+.runtime-bit-chip[data-state="unavailable"] {
+	border-style: dashed;
+	background: transparent;
+	color: #98a7b8;
+}
+
+.runtime-bit-column[data-tone="status"] .runtime-bit-chip[data-state="on"] {
+	border-color: #ffe795;
+	background: #e9bd42;
+	color: #201803;
+	box-shadow: 0 0 8px #e9bd4240;
+}
+
+.runtime-bit-column[data-tone="error"] .runtime-bit-chip[data-state="on"] {
+	border-color: #ffafa8;
+	background: #ff8178;
+	color: #2b0c09;
+	box-shadow: 0 0 8px #ff817840;
+}

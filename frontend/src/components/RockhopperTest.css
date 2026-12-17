@@ -1,0 +1,241 @@
+.rockhopper-test-toolbar {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+}
+
+.rockhopper-test h2 {
+	margin: 0;
+	font-size: 1.15rem;
+}
+
+.rockhopper-test-toolbar button,
+.rockhopper-test-report-controls button {
+	border: 1px solid #579be6;
+	border-radius: 4px;
+	background: #245c93;
+	color: #fff;
+	padding: 6px 12px;
+	font: inherit;
+	cursor: pointer;
+}
+
+.rockhopper-test-toolbar button:disabled,
+.rockhopper-test-report-controls button:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
+
+.rockhopper-test-steps {
+	display: grid;
+	gap: 6px;
+	padding-left: 1.6rem;
+}
+
+.rockhopper-test-steps > li {
+	padding: 8px 12px;
+	border: 1px solid #444;
+	border-radius: 5px;
+	background: #272727;
+}
+
+.rockhopper-test-steps.selectable > li {
+	cursor: pointer;
+}
+
+.rockhopper-test-steps.selectable > li:hover:not([aria-current="step"], [data-state="Passed"]) {
+	border-color: #579be6;
+}
+
+.rockhopper-test-step-select {
+	border: 0;
+	padding: 0;
+	background: none;
+	color: inherit;
+	font: inherit;
+	font-weight: 700;
+	cursor: inherit;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+
+.rockhopper-test-step-select:focus-visible {
+	outline: 2px solid #8fc2ff;
+	outline-offset: 3px;
+}
+
+.rockhopper-test-steps > li[aria-current="step"] {
+	border-color: #3a6caa;
+	background: #223246;
+}
+
+.rockhopper-test-steps > li[data-state="Passed"] {
+	border-color: #429bff;
+	background: #1d3046;
+}
+
+.rockhopper-test-next {
+	grid-column: 3;
+	justify-self: end;
+}
+
+.rockhopper-test-next:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
+
+.rockhopper-test-step-heading {
+	display: grid;
+	grid-template-columns: minmax(0, min(14rem, 40%)) minmax(0, 1fr) 70px;
+	align-items: center;
+	gap: 12px;
+}
+
+.rockhopper-test-step-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.rockhopper-test-step-heading:not(:has(.rockhopper-test-chips)) > .rockhopper-test-step-title {
+	grid-column: 1 / span 2;
+}
+
+.rockhopper-test-step-led {
+	flex: 0 0 11px;
+	height: 11px;
+	border: 1px solid #676767;
+	border-radius: 50%;
+	background: #353535;
+}
+
+.rockhopper-test-steps > li[data-state="In progress"] .rockhopper-test-step-led {
+	border-color: #3a6caa;
+	background: #244b80;
+}
+
+.rockhopper-test-steps > li[data-state="Passed"] .rockhopper-test-step-led {
+	border-color: #9acaff;
+	background: #429bff;
+	box-shadow: 0 0 6px #429bff;
+}
+
+.rockhopper-test-chips {
+	grid-column: 2;
+	justify-self: end;
+	justify-content: safe flex-end;
+	margin-left: 0;
+	min-width: 0;
+	width: min(100%, 34rem);
+	box-sizing: border-box;
+	gap: 6px;
+	overflow-x: auto;
+	padding: 4px;
+}
+
+.rockhopper-test-report-controls {
+	display: flex;
+	align-items: center;
+}
+
+.rockhopper-test-report-controls input {
+	box-sizing: border-box;
+	flex: 1 1 19rem;
+	min-width: 0;
+	max-width: 19rem;
+	padding: 6px 8px;
+	border: 1px solid #6d849e;
+	border-radius: 4px;
+	background: #1b2532;
+	color: inherit;
+	font: inherit;
+}
+
+.rockhopper-test-report-controls button {
+	flex: none;
+	white-space: nowrap;
+}
+
+.rockhopper-test-chips .opto-dot {
+	box-sizing: border-box;
+	flex: 0 0 calc((100% - 18px) / 4);
+	min-width: 7rem;
+	padding-inline: 5px;
+	text-align: center;
+	white-space: nowrap;
+}
+
+.rockhopper-test-relays .opto-dot {
+	flex-basis: calc((100% - 24px) / 5);
+	min-width: 4.5rem;
+}
+
+.rockhopper-test-reading-chip:not(.triggered) {
+	color: #e2edfa;
+	background: #303e50;
+	border-color: #56708e;
+}
+
+.rockhopper-test-calibration-controls button {
+	flex: 0 0 auto;
+	align-self: center;
+	padding: 4px 8px;
+	font-size: 12px;
+	white-space: nowrap;
+}
+
+.rockhopper-test-pressure-controls .opto-dot {
+	flex: 0 0 5.25rem;
+	min-width: 0;
+}
+
+.rockhopper-test-pressure-controls .opto-dot[data-not-fitted="true"] {
+	border-color: #555;
+	background:
+		linear-gradient(to bottom right, transparent calc(50% - 1px), #cf5858 50%, transparent calc(50% + 1px)),
+		linear-gradient(to top right, transparent calc(50% - 1px), #cf5858 50%, transparent calc(50% + 1px)),
+		#363636;
+}
+
+.rockhopper-test-bosch-chip {
+	display: grid;
+	gap: 2px;
+}
+
+.rockhopper-test-bosch-chip span:first-child {
+	font-size: 0.75rem;
+}
+
+.rockhopper-test-chips .opto-dot.triggered[data-color] {
+	background: var(--output-color, #27ae60);
+	border-color: var(--output-color, #27ae60);
+	box-shadow: 0 0 5px var(--output-color, #27ae60);
+}
+
+.rockhopper-test-chips [data-color="orange"] {
+	--output-color: #b95e16;
+}
+
+.rockhopper-test-chips [data-color="red"] {
+	--output-color: #bd3838;
+}
+
+.rockhopper-test-voltage-chip {
+	display: flex;
+	align-items: baseline;
+	justify-content: center;
+	gap: 4px;
+}
+
+.rockhopper-test-voltage-chip span:first-child {
+	font-size: 0.75rem;
+}
+
+.rockhopper-test-voltage-chip.fault {
+	background: #2d1e1e;
+	color: #ff8a80;
+	border-color: #c0392b;
+}
+

@@ -16,9 +16,9 @@ body {
 
 /* --- HEADER & LOGO (CLEAN STATIC VERSION) --- */
 .app-main-header {
-	background: linear-gradient(90deg, #1a1a1a 0%, #004d00 50%, #1a1a1a 100%);
+	background: linear-gradient(90deg, #111c2c 0%, #174c80 50%, #111c2c 100%);
 	padding: 8px 30px;
-	border-bottom: 2px solid #008800;
+	border-bottom: 2px solid #579be6;
 	box-shadow: 0 4px 10px rgba(0,0,0,0.5);
 	flex-shrink: 0;
 }
@@ -46,7 +46,7 @@ body {
 	width: auto;
 	display: block;
 	/* Subtle glow to make the logo pop against the dark background */
-	filter: drop-shadow(0 0 2px rgba(0, 255, 0, 0.2));
+	filter: drop-shadow(0 0 2px rgba(87, 155, 230, 0.2));
 }
 
 .app-main-header h1 {
@@ -55,7 +55,7 @@ body {
 	font-size: 22px;
 	letter-spacing: 3px;
 	color: #fff;
-	text-shadow: 0 0 10px rgba(0,255,0,0.5);
+	text-shadow: 0 0 10px rgba(87, 155, 230, 0.5);
 	text-align: center;
 }
 
@@ -92,15 +92,6 @@ body {
 	box-shadow: 0 2px 5px rgba(0,0,0,0.3);
 }
 
-.section-header-with-icon {
-	display: flex;
-	justify-content: space-between;
-	align-items: center;
-	border-bottom: 1px solid #333;
-	margin-bottom: 5px;
-	padding-bottom: 5px;
-}
-
 .section-title {
 	margin-top: 0;
 	margin-bottom: 5px;
@@ -108,11 +99,6 @@ body {
 	color: #aaa;
 	text-transform: uppercase;
 	letter-spacing: 1px;
-}
-
-.section-header-with-icon .section-title {
-	border-bottom: none;
-	margin-bottom: 0;
 }
 
 .hardware-info {
@@ -135,44 +121,6 @@ body {
 	padding: 0 10px;
 	letter-spacing: 2px;
 }
-
-/* --- DATA MONITOR (HEX) --- */
-.data-len-tag {
-	background-color: #333;
-	padding: 2px 6px;
-	border-radius: 3px;
-	font-size: 11px;
-	color: #00ff00;
-	margin-left: 10px;
-}
-
-.div-raw-rec-data-container {
-	background-color: #0a0a0a;
-	color: #33ff33;
-	padding: 8px;
-	border-radius: 4px;
-	font-family: 'Courier New', monospace;
-	font-size: 10px;
-	height: 72px;
-	overflow-y: auto;
-	border: 1px solid #00ff0033;
-}
-
-.no-data-msg {
-	color: #444;
-	font-style: italic;
-	text-align: center;
-	padding-top: 45px;
-}
-
-.hex-row {
-	display: flex;
-	gap: 4px;
-	border-bottom: 1px solid #1a1a1a;
-}
-
-.hex-offset { color: #666; margin-right: 4px; }
-.hex-byte { min-width: 2.1ch; text-align: center; }
 
 /* --- RIGHT PANEL & TABS --- */
 .right-panel {
@@ -208,8 +156,9 @@ body {
 }
 
 .tab-btn.active {
-	background-color: #111;
-	color: #00ff00;
+	background-color: #245c93;
+	border-color: #579be6;
+	color: #f0f7ff;
 	position: relative;
 }
 
@@ -218,7 +167,7 @@ body {
 	position: absolute;
 	top: -1px; left: 0; right: 0;
 	height: 2px;
-	background-color: #00ff00;
+	background-color: #9acbff;
 }
 
 .tab-container {
@@ -228,18 +177,15 @@ body {
 	min-height: 0;
 }
 
-/* --- GLOBAL CONTROLS --- */
-.button-start-comm {
-	width: 100%;
-	padding: 10px;
-	font-size: 13px;
-	font-weight: bold;
-	cursor: pointer;
-	border-radius: 4px;
-	border: none;
-	color: white;
-	margin-top: 10px;
-	transition: opacity 0.2s;
+.readout-fields {
+	display: grid;
+	grid-template-columns: 1fr auto;
+	gap: 5px 12px;
+}
+
+.readout-fields dd {
+	margin: 0;
+	font-family: Consolas, monospace;
 }
 
 .app-footer {

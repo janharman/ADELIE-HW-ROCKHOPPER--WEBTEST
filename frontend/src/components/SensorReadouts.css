@@ -1,0 +1,41 @@
+.sensor-readouts {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 12px;
+	margin: 0;
+}
+
+.sensor-readouts dt {
+	margin-bottom: 5px;
+	color: #c9daec;
+	font-size: 13px;
+	font-weight: 700;
+}
+
+.sensor-value {
+	display: flex;
+	justify-content: flex-end;
+	align-items: baseline;
+	gap: 6px;
+	min-width: 120px;
+	margin: 0;
+	padding: 7px 10px;
+	border: 1px solid #536984;
+	border-radius: 6px;
+	background: #151c26;
+	color: #e2efff;
+	font-family: Consolas, monospace;
+	font-size: 24px;
+	font-weight: 700;
+}
+
+.sensor-value[data-warning="true"] {
+	border-color: #ff8178;
+	background: #892b2b;
+	color: #fff1ef;
+}
+
+.sensor-unit {
+	font-size: 13px;
+}
+

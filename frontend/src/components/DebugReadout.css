@@ -1,0 +1,45 @@
+.debug-readout {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	min-width: 0;
+	margin: 0;
+	padding: 8px 0;
+	border-top: 1px solid #3c4652;
+	overflow-x: auto;
+	white-space: nowrap;
+	font-size: 14px;
+}
+
+.debug-title {
+	color: #d1dfed;
+	font-weight: 700;
+}
+
+.debug-chips {
+	display: flex;
+	gap: 8px;
+	margin: 0;
+}
+
+.debug-chips > div {
+	display: flex;
+	align-items: baseline;
+	gap: 8px;
+	padding: 5px 9px;
+	border: 1px solid #536984;
+	border-radius: 5px;
+	background: #242d38;
+}
+
+.debug-readout dt {
+	color: #d1dfed;
+}
+
+.debug-readout dd {
+	margin: 0;
+	font-family: Consolas, monospace;
+	font-size: 16px;
+	font-weight: 700;
+	color: #a7d2ff;
+}

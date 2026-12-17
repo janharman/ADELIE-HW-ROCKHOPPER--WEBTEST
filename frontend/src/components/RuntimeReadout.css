@@ -1,0 +1,4 @@
+.runtime-readout {
+	display: grid;
+	gap: 16px;
+}

@@ -1,0 +1,89 @@
+.calibration {
+	display: grid;
+	gap: 12px;
+	max-width: 860px;
+}
+
+.calibration-actions {
+	display: flex;
+	align-items: center;
+	flex-wrap: wrap;
+	gap: 8px 14px;
+}
+
+.calibration-actions label {
+	display: flex;
+	align-items: center;
+	gap: 6px;
+	font-size: 13px;
+}
+
+.calibration-actions input {
+	accent-color: #579be6;
+}
+
+.calibration-actions code {
+	color: #aab8c9;
+}
+
+.calibration-table-wrap {
+	overflow-x: auto;
+	border: 1px solid #3c4652;
+	border-radius: 6px;
+}
+
+.calibration-table {
+	width: 100%;
+	border-collapse: collapse;
+	color: #e2efff;
+	background: #191f27;
+	font-size: 13px;
+}
+
+.calibration-table caption {
+	padding: 8px 12px;
+	text-align: left;
+	font-weight: 700;
+	background: #273443;
+}
+
+.calibration-table th,
+.calibration-table td {
+	padding: 4px 10px;
+	border-bottom: 1px solid #303b48;
+	text-align: left;
+}
+
+.calibration-table th {
+	font-weight: 600;
+}
+
+.calibration-table thead,
+.calibration-table tfoot {
+	background: #222c38;
+}
+
+.calibration-table input {
+	box-sizing: border-box;
+	width: 8rem;
+	border: 1px solid #536984;
+	border-radius: 4px;
+	padding: 3px 6px;
+	background: #151c26;
+	color: #e2efff;
+	font: inherit;
+	font-variant-numeric: tabular-nums;
+	text-align: right;
+}
+
+.calibration-table input:disabled {
+	border-color: transparent;
+	background: transparent;
+	color: #98a7b8;
+}
+
+.calibration-table .calibration-live-value {
+	color: #c9e2ff;
+	font-variant-numeric: tabular-nums;
+	white-space: nowrap;
+}

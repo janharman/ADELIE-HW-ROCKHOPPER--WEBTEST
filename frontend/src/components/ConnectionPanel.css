@@ -1,0 +1,118 @@
+.section-header-with-icon {
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	border-bottom: 1px solid #333;
+	margin-bottom: 5px;
+	padding-bottom: 5px;
+}
+
+.section-header-with-icon .section-title {
+	border-bottom: none;
+	margin-bottom: 0;
+}
+
+.connection-settings {
+	margin: 6px 0 0;
+	text-align: center;
+	font-size: 0.875rem;
+	font-style: italic;
+	font-weight: 400;
+	opacity: 0.8;
+}
+
+.modbus-address {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 12px;
+	margin-top: 10px;
+}
+
+.modbus-address input {
+	box-sizing: border-box;
+	width: 120px;
+	font-size: 18px;
+	text-align: center;
+	background: #151c26;
+	color: #fff;
+	border: 1px solid #536984;
+	border-radius: 4px;
+	padding: 8px 12px;
+}
+
+.register-read-error {
+	color: #ff9a9a;
+}
+
+.firmware-readout {
+	align-items: center;
+}
+
+.firmware-readout dd {
+	font-size: 22px;
+	font-weight: 700;
+	text-align: right;
+	color: #aaa;
+}
+
+.firmware-readout[data-loaded="true"] dd {
+	color: #a7d2ff;
+}
+
+.firmware-readout .serial-number {
+	min-width: 5ch;
+	padding: 4px 10px;
+	border: 1px solid #536984;
+	border-radius: 4px;
+	background: #151c26;
+	font-size: 32px;
+	text-align: center;
+}
+
+.firmware-readout[data-stale="true"] .serial-number {
+	border-color: #394552;
+	background: #1d2229;
+}
+
+.firmware-info-text {
+	box-sizing: border-box;
+	height: calc(8lh + 18px);
+	margin: 0;
+	padding: 8px;
+	overflow-y: auto;
+	scrollbar-gutter: stable;
+	border: 1px solid #536984;
+	border-radius: 4px;
+	background: #0a0a0a;
+	color: #a7d2ff;
+	font: 12px/1.45 Consolas, monospace;
+	white-space: pre-wrap;
+	overflow-wrap: anywhere;
+}
+
+.firmware-info-text[data-empty="true"] {
+	display: grid;
+	place-items: center;
+	color: #98a7b8;
+	font-style: italic;
+}
+
+.button-start-comm {
+	background-color: #174c80;
+	width: 100%;
+	padding: 10px;
+	font-size: 13px;
+	font-weight: bold;
+	cursor: pointer;
+	border-radius: 4px;
+	border: none;
+	color: white;
+	margin-top: 10px;
+	transition: opacity 0.2s;
+}
+
+.button-start-comm:disabled {
+	opacity: 0.6;
+	cursor: default;
+}

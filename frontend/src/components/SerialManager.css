@@ -18,9 +18,9 @@
 
 /* Connection states */
 .status-badge.online { 
-    color: #00ff00; 
-    border-color: #008800;
-    box-shadow: inset 0 0 5px rgba(0, 255, 0, 0.2);
+    color: #a7d2ff;
+    border-color: #579be6;
+    box-shadow: inset 0 0 5px rgba(87, 155, 230, 0.2);
 }
 
 .status-badge.offline { 
